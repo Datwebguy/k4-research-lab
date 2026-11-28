@@ -10,3 +10,4 @@ experiments/**/gm2*
 experiments/**/hc*
 experiments/**/vim
 experiments/**/dg_bif
+*.egg-info/
