@@ -89,9 +89,11 @@ def run(job):
     ok = False; det = "planted tag not reported"
     for line in out.splitlines():
         if sub[0] == "mono" and line.startswith("MONOHIT " + want + " "):
+            # col.c prints no permutation id, so several hits can share a tag; PASS if ANY of them agrees (fix, session 4)
             dec = line.split()[-1]
-            agree = all(x == '?' or x.upper() == y for x, y in zip(dec, Pt)); ok = agree
-            det = f"{line[:60]}... decrypt agrees={agree}, known={sum(x!='?' for x in dec)}/97"; break
+            agree = all(x == '?' or x.upper() == y for x, y in zip(dec, Pt))
+            det = f"{line[:60]}... decrypt agrees={agree}, known={sum(x!='?' for x in dec)}/97"
+            if agree: ok = True; break
         if sub[0] == "per" and line.startswith("PERHIT " + want + " "):
             _, a, mode, model, L = sub
             m = re.search(r"alph=(\d+) mode=(\d) model=(\d) L=(\d+)", line)
@@ -137,6 +139,8 @@ if __name__ == "__main__":
     jobs.append(("routes_inv_1", "tr/routes_inv.c", "", P.inverse(src), ("per", 6, 1, 1, 7), f"A24x{Ha}/97 ra=50 B5x{Hb} rb=29 INV", 9))
     src, Ha, Hb = route_src(9, 11, 97, 7 * 8 + 3 * 2 + 1, 5 * 8)
     jobs.append(("routes_inv_2", "tr/routes_inv.c", "", src, ("mono",), f"A9x{Ha}/97 ra=63 B11x{Hb} rb=40", 10))
-    with ThreadPoolExecutor(4) as ex: res = list(ex.map(run, jobs))
+    import sys
+    if len(sys.argv) > 1: jobs = [j for j in jobs if j[0] in sys.argv[1].split(",")]   # optional subset
+    with ThreadPoolExecutor(2) as ex: res = list(ex.map(run, jobs))
     json.dump(res, open("logs/ctl_tr.json", "w"), indent=1)
     print("ALL PASS" if all(r["PASS"] for r in res) else "SOME FAIL")
