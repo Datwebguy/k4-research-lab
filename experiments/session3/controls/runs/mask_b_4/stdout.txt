@@ -1,0 +1,5 @@
+tested 192660 configs; conflict-free with L<=13: 0
+tested 5928 consistent 3
+(24, 9, 15, 18, 'var', (8, 24))
+(24, 9, 15, 18, 'vig', (8, 24))
+(24, 11, 13, 17, 'beau', (1, 24))

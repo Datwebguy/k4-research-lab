@@ -1,0 +1,3 @@
+{"search": "tr/col.c", "run": "col_1", "args": "10 0", "sub": ["mono"], "want": "col w=10 dir=1", "PASS": false, "detail": "MONOHIT col w=10 dir=1 n?clinical?o??bstonl?eastnortheastnan... decrypt agrees=False, known=80/97", "last": ["DONE"], "nmono": 192, "nper": 0}
+{"search": "tr/col.c", "run": "col_3", "args": "10 0", "sub": ["per", 0, 0, 0, 4], "want": "col w=3 dir=0", "PASS": true, "detail": "PERHIT col w=3 dir=0 alph=0 mode=0 model=0 L=4", "last": ["DONE"], "nmono": 0, "nper": 2}
+{"search": "tr/col.c", "run": "col_2", "args": "10 0", "sub": ["per", 7, 1, 1, 12], "want": "col w=10 dir=0", "PASS": true, "detail": "PERHIT col w=10 dir=0 alph=7 mode=1 model=1 L=12", "last": ["DONE"], "nmono": 0, "nper": 1}

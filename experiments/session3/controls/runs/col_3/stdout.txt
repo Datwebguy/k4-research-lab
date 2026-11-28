@@ -1,0 +1,12 @@
+single w=2 done tested=4 mono=0 per=0
+PERHIT col w=3 dir=0 alph=0 mode=0 model=0 L=4
+PERHIT col w=3 dir=0 alph=0 mode=2 model=0 L=4
+single w=3 done tested=16 mono=0 per=2
+single w=4 done tested=64 mono=0 per=2
+single w=5 done tested=304 mono=0 per=2
+single w=6 done tested=1744 mono=0 per=2
+single w=7 done tested=11824 mono=0 per=2
+single w=8 done tested=92464 mono=0 per=2
+single w=9 done tested=818224 mono=0 per=2
+single w=10 done tested=8075824 mono=0 per=2
+DONE
