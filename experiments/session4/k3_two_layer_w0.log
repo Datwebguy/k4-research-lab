@@ -3,3 +3,12 @@ progress 0 0
 progress 6000 1
 progress 12000 7
 progress 18000 8
+progress 24000 17
+progress 30000 20
+progress 36000 27
+progress 42000 34
+progress 48000 41
+progress 54000 49
+progress 60000 61
+progress 66000 66
+done worker 0 hits 69

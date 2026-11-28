@@ -4,3 +4,11 @@ progress 6002 2
 progress 12002 8
 progress 18002 10
 progress 24002 17
+progress 30002 20
+progress 36002 21
+progress 42002 24
+progress 48002 25
+progress 54002 32
+progress 60002 32
+progress 66002 37
+done worker 2 hits 42
