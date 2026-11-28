@@ -1,0 +1,6 @@
+grids 146
+MONOHIT A9x11/97 ra=56 B11x9 rb=40 sa?co??an?ne?er?e?ioleastnortheast?esarelocationa?oneintakeerotberlinclockallastne?s?acka?estore?
+MONOHIT A9x11/97 ra=63 B11x9 rb=40 sa?co??an?ne?er?e?ioleastnortheast?esarelocationa?oneintakeerotberlinclockallastne?s?acka?estore?
+MONOHIT A11x9/97 ra=40 B9x11 rb=56 INV sa?co??an?ne?er?e?ioleastnortheast?esarelocationa?oneintakeerotberlinclockallastne?s?acka?estore?
+MONOHIT A11x9/97 ra=40 B9x11 rb=63 INV sa?co??an?ne?er?e?ioleastnortheast?esarelocationa?oneintakeerotberlinclockallastne?s?acka?estore?
+DONE perms_passing_pad=37006984 tested=73973384 mono=4 per=0

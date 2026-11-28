@@ -1,0 +1,10 @@
+grids 146
+PERHIT A5x20/97 ra=26 B24x5 rb=50 alph=6 mode=1 model=1 L=7
+PERHIT A5x20/97 ra=26 B24x5 rb=53 alph=6 mode=1 model=1 L=7
+PERHIT A5x20/97 ra=29 B24x5 rb=50 alph=6 mode=1 model=1 L=7
+PERHIT A5x20/97 ra=29 B24x5 rb=53 alph=6 mode=1 model=1 L=7
+PERHIT A24x5/97 ra=50 B5x20 rb=26 INV alph=6 mode=1 model=1 L=7
+PERHIT A24x5/97 ra=50 B5x20 rb=29 INV alph=6 mode=1 model=1 L=7
+PERHIT A24x5/97 ra=53 B5x20 rb=26 INV alph=6 mode=1 model=1 L=7
+PERHIT A24x5/97 ra=53 B5x20 rb=29 INV alph=6 mode=1 model=1 L=7
+DONE perms_passing_pad=37006984 tested=73973384 mono=0 per=8
