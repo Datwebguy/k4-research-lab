@@ -17,6 +17,6 @@ Ciphertext (97): see `datasets/ciphertext/k4.txt`. Known plaintext (1-based): 22
 Setup: `python3 -m venv .venv && . .venv/bin/activate && pip install -r requirements.lock.txt && pip install -e . --no-deps`; test: `pytest -q`.
 
 ## Established so far (all in the registry)
-Pure transposition impossible (3 E's needed, 2 in ciphertext); >=3 alphabets needed; Playfair/Hill(2-4)/5x5-alphabet ciphers dead;
+Ciphertext IoC = 0.0361 (verified; 0/20000 English-like simulations that low) => no monoalphabetic substitution, with or without transposition. Pure transposition impossible (3 E's needed, 2 in ciphertext); >=3 alphabets needed; Playfair/Hill(2-4)/5x5-alphabet ciphers dead;
 periodic and Gromark/Vimark families, columnar/route transpositions + periodic keys, stacked keys, clock/number-theme keys: all ruled out over stated ranges.
 Open: non-periodic/unnamed key rules, irregular transposition/masking, two non-periodic layers, hand-made alphabets, World Clock city ring.
