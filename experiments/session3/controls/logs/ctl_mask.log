@@ -13,3 +13,4 @@
 {"search": "mask_b2.py", "run": "mask_b2_1", "mode": "vig", "PASS": true, "detail": "best (miss=0, mode=var) decrypt agrees with planted: True; known=97/97"}
 {"search": "mask_b2.py", "run": "mask_b2_2", "mode": "var", "PASS": true, "detail": "best (miss=0, mode=var) decrypt agrees with planted: True; known=97/97"}
 {"search": "mask_b2.py", "run": "mask_b2_3", "mode": "vig", "PASS": true, "detail": "best (miss=0, mode=var) decrypt agrees with planted: True; known=97/97"}
+{"search": "mask_d.py", "run": "mask_d_1", "planted": [24, "K3P", "KA", "AZ", "KA", "beau", 4, 100], "PASS": true, "detail": "planted 24/24 in printed top15: True; top=[(24, 'KALL', 'KA', 'AZ', 'KA', 'beau', 4, 1302), (24, 'K3P', 'KA', 'AZ', 'KA', 'beau', 4, 100)]"}
