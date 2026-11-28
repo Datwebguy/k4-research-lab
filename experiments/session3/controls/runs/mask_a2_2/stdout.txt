@@ -1,0 +1,2 @@
+tested 192660 configs; conflict-free with L<=13: 1
+(13, 18, 'beau', 6, -6)

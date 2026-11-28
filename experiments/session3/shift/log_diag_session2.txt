@@ -1,0 +1,8 @@
+truth score -4.09 crib mismatches 0 decrypt==pt True
+(b) SA from truth, final state: score -4.09 crib mismatches 0 noncrib acc 1.0
+(c) after projection: score -5.26 mismatches 0 acc 0.877 alphabet entries changed 26 shifts changed 0
+(a) run_shift2: found -6.809 vs truth -4.09 acc 0.589 time 2
+truth score -4.09 crib mismatches 0 decrypt==pt True
+(b) SA from truth, final state: score -4.081 crib mismatches 0 noncrib acc 0.986
+(c) after projection: score -4.081 mismatches 0 acc 0.986 alphabet entries changed 0 shifts changed 0
+(a) run_shift2: found -5.233 vs truth -4.09 acc 0.274 time 8

@@ -1,0 +1,4 @@
+tested 192660 configs; conflict-free with L<=13: 0
+tested 5928 consistent 2
+(24, 5, 19, 12, 'beau', (1, 20))
+(24, 11, 13, 9, 'beau', (1, 24))

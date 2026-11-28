@@ -1,0 +1,286 @@
+{
+ "observed": {
+  "AZ/AZ_vig": {
+   "equal_pairs": 13,
+   "adjacent_doubles": 1,
+   "longest_AP_any_d": 3,
+   "longest_tableau_line_run": 2,
+   "longest_word": 4,
+   "offset42_diff_mode": 3,
+   "offset42_sum_mode": 2,
+   "mirror_equal_max": 2
+  },
+  "AZ/AZ_beau": {
+   "equal_pairs": 22,
+   "adjacent_doubles": 3,
+   "longest_AP_any_d": 3,
+   "longest_tableau_line_run": 3,
+   "longest_word": 4,
+   "offset42_diff_mode": 1,
+   "offset42_sum_mode": 3,
+   "mirror_equal_max": 2
+  },
+  "AZ/AZ_var": {
+   "equal_pairs": 13,
+   "adjacent_doubles": 1,
+   "longest_AP_any_d": 3,
+   "longest_tableau_line_run": 3,
+   "longest_word": 0,
+   "offset42_diff_mode": 3,
+   "offset42_sum_mode": 2,
+   "mirror_equal_max": 2
+  },
+  "KA/KA_vig": {
+   "equal_pairs": 11,
+   "adjacent_doubles": 0,
+   "longest_AP_any_d": 3,
+   "longest_tableau_line_run": 4,
+   "longest_word": 0,
+   "offset42_diff_mode": 4,
+   "offset42_sum_mode": 2,
+   "mirror_equal_max": 2
+  },
+  "KA/KA_beau": {
+   "equal_pairs": 12,
+   "adjacent_doubles": 0,
+   "longest_AP_any_d": 3,
+   "longest_tableau_line_run": 2,
+   "longest_word": 0,
+   "offset42_diff_mode": 2,
+   "offset42_sum_mode": 2,
+   "mirror_equal_max": 2
+  },
+  "KA/KA_var": {
+   "equal_pairs": 11,
+   "adjacent_doubles": 0,
+   "longest_AP_any_d": 3,
+   "longest_tableau_line_run": 3,
+   "longest_word": 4,
+   "offset42_diff_mode": 4,
+   "offset42_sum_mode": 2,
+   "mirror_equal_max": 2
+  },
+  "AZ/KA_vig": {
+   "equal_pairs": 9,
+   "adjacent_doubles": 0,
+   "longest_AP_any_d": 2,
+   "longest_tableau_line_run": 3,
+   "longest_word": 0,
+   "offset42_diff_mode": 1,
+   "offset42_sum_mode": 2,
+   "mirror_equal_max": 1
+  },
+  "AZ/KA_beau": {
+   "equal_pairs": 18,
+   "adjacent_doubles": 1,
+   "longest_AP_any_d": 3,
+   "longest_tableau_line_run": 3,
+   "longest_word": 4,
+   "offset42_diff_mode": 2,
+   "offset42_sum_mode": 2,
+   "mirror_equal_max": 2
+  },
+  "AZ/KA_var": {
+   "equal_pairs": 9,
+   "adjacent_doubles": 0,
+   "longest_AP_any_d": 2,
+   "longest_tableau_line_run": 2,
+   "longest_word": 4,
+   "offset42_diff_mode": 1,
+   "offset42_sum_mode": 2,
+   "mirror_equal_max": 1
+  },
+  "KA/AZ_vig": {
+   "equal_pairs": 10,
+   "adjacent_doubles": 1,
+   "longest_AP_any_d": 3,
+   "longest_tableau_line_run": 2,
+   "longest_word": 4,
+   "offset42_diff_mode": 2,
+   "offset42_sum_mode": 3,
+   "mirror_equal_max": 2
+  },
+  "KA/AZ_beau": {
+   "equal_pairs": 17,
+   "adjacent_doubles": 1,
+   "longest_AP_any_d": 3,
+   "longest_tableau_line_run": 2,
+   "longest_word": 0,
+   "offset42_diff_mode": 2,
+   "offset42_sum_mode": 5,
+   "mirror_equal_max": 2
+  },
+  "KA/AZ_var": {
+   "equal_pairs": 10,
+   "adjacent_doubles": 1,
+   "longest_AP_any_d": 3,
+   "longest_tableau_line_run": 2,
+   "longest_word": 4,
+   "offset42_diff_mode": 2,
+   "offset42_sum_mode": 3,
+   "mirror_equal_max": 2
+  }
+ },
+ "observed_words": {
+  "AZ/AZ_vig": "KORN",
+  "AZ/AZ_beau": "CECH",
+  "AZ/AZ_var": "",
+  "KA/KA_vig": "",
+  "KA/KA_beau": "",
+  "KA/KA_var": "LIEU",
+  "AZ/KA_vig": "",
+  "AZ/KA_beau": "YARA",
+  "AZ/KA_var": "SORA",
+  "KA/AZ_vig": "AIDA",
+  "KA/AZ_beau": "",
+  "KA/AZ_var": "GROW"
+ },
+ "observed_max_over_variants": {
+  "equal_pairs": 22,
+  "adjacent_doubles": 3,
+  "longest_AP_any_d": 3,
+  "longest_tableau_line_run": 4,
+  "longest_word": 4,
+  "offset42_diff_mode": 4,
+  "offset42_sum_mode": 5,
+  "mirror_equal_max": 2
+ },
+ "observed_argmax_variant": {
+  "equal_pairs": [
+   "AZ/AZ_beau"
+  ],
+  "adjacent_doubles": [
+   "AZ/AZ_beau"
+  ],
+  "longest_AP_any_d": [
+   "AZ/AZ_vig",
+   "AZ/AZ_beau",
+   "AZ/AZ_var",
+   "KA/KA_vig",
+   "KA/KA_beau",
+   "KA/KA_var",
+   "AZ/KA_beau",
+   "KA/AZ_vig",
+   "KA/AZ_beau",
+   "KA/AZ_var"
+  ],
+  "longest_tableau_line_run": [
+   "KA/KA_vig"
+  ],
+  "longest_word": [
+   "AZ/AZ_vig",
+   "AZ/AZ_beau",
+   "KA/KA_var",
+   "AZ/KA_beau",
+   "AZ/KA_var",
+   "KA/AZ_vig",
+   "KA/AZ_var"
+  ],
+  "offset42_diff_mode": [
+   "KA/KA_vig",
+   "KA/KA_var"
+  ],
+  "offset42_sum_mode": [
+   "KA/AZ_beau"
+  ],
+  "mirror_equal_max": [
+   "AZ/AZ_vig",
+   "AZ/AZ_beau",
+   "AZ/AZ_var",
+   "KA/KA_vig",
+   "KA/KA_beau",
+   "KA/KA_var",
+   "AZ/KA_beau",
+   "KA/AZ_vig",
+   "KA/AZ_beau",
+   "KA/AZ_var"
+  ]
+ },
+ "offset42": {
+  "AZ/AZ_vig": {
+   "diff": "LJZIIEMQLLQ",
+   "sum": "NFXMOIIMXPK"
+  },
+  "AZ/AZ_beau": {
+   "diff": "FRXSYCIAZHK",
+   "sum": "XNPUEKUUNBE"
+  },
+  "AZ/AZ_var": {
+   "diff": "PRBSSWOKPPK",
+   "sum": "NVDOMSSODLQ"
+  },
+  "KA/KA_vig": {
+   "diff": "KHHNOWHLCSH",
+   "sum": "MBXXQALFMWT"
+  },
+  "KA/KA_beau": {
+   "diff": "EPXNGYXLKOT",
+   "sum": "YLLNGWFVYKH"
+  },
+  "KA/KA_var": {
+   "diff": "QTTNMETPYIT",
+   "sum": "OZDDKAPVOEH"
+  },
+  "AZ/KA_vig": {
+   "diff": "KHDIPLEGMSQ",
+   "sum": "APVODXCWKKQ"
+  },
+  "AZ/KA_beau": {
+   "diff": "EPBSFJAQAOK",
+   "sum": "KXNWTZOEAWK"
+  },
+  "AZ/KA_var": {
+   "diff": "QTXSLPWUOIK",
+   "sum": "ALFMXDYEQQK"
+  },
+  "KA/AZ_vig": {
+   "diff": "LJDNHPPVBLH",
+   "sum": "ZRZVBLRVZBN"
+  },
+  "KA/AZ_beau": {
+   "diff": "FRTNZRFVJHT",
+   "sum": "LBNLRHLLLPB"
+  },
+  "KA/AZ_var": {
+   "diff": "PRXNTLLFZPT",
+   "sum": "BJBFZPJFBZN"
+  }
+ },
+ "null_n": 20000,
+ "p_max_over_variants(>=obs)": {
+  "equal_pairs": 0.03425,
+  "adjacent_doubles": 0.32435,
+  "longest_AP_any_d": 0.9971,
+  "longest_tableau_line_run": 0.1022,
+  "longest_word": 0.99965,
+  "offset42_diff_mode": 0.1121,
+  "offset42_sum_mode": 0.006,
+  "mirror_equal_max": 0.999
+ },
+ "p_AZvig_only(>=obs)": {
+  "equal_pairs": 0.24645,
+  "adjacent_doubles": 0.57565,
+  "longest_AP_any_d": 0.5425,
+  "longest_tableau_line_run": 0.99965,
+  "longest_word": 0.50295,
+  "offset42_diff_mode": 0.1851,
+  "offset42_sum_mode": 0.9159,
+  "mirror_equal_max": 0.5966
+ },
+ "null_mean_max": {
+  "equal_pairs": 15.34035,
+  "adjacent_doubles": 2.2087,
+  "longest_AP_any_d": 3.18725,
+  "longest_tableau_line_run": 3.04915,
+  "longest_word": 4.41815,
+  "offset42_diff_mode": 2.9173,
+  "offset42_sum_mode": 2.897,
+  "mirror_equal_max": 2.41765
+ },
+ "positive_controls": {
+  "period7_equal_pairs": 31,
+  "progressive_longest_AP": 13,
+  "runningkey_longest_word": 5,
+  "offset42_diff_mode_for_key_with_k[i+42]=k[i]+5": 11
+ }
+}

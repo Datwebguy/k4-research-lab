@@ -1,0 +1,2 @@
+('Q1', 'gloves') 12
+words 9482 hits 1

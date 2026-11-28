@@ -1,0 +1,2 @@
+[(0, 20, 'ABSCISSA', 'beau'), (0, 26, 'EGYPT', 'beau'), (0, 26, 'EGYPT', 'var'), (0, 26, 'EGYPT', 'vig'), (0, 26, 'ENIGMA', 'var'), (0, 26, 'ENIGMA', 'vig'), (0, 27, '', 'beau'), (0, 27, '', 'var'), (0, 27, '', 'vig'), (0, 27, 'ABSCISSA', 'beau'), (0, 27, 'ABSCISSA', 'var'), (0, 27, 'ABSCISSA', 'vig'), (0, 27, 'BERLIN', 'beau'), (0, 27, 'BERLIN', 'var'), (0, 27, 'BERLIN', 'vig')]
+[(0, 20, 'ABSCISSA', 'beau')]

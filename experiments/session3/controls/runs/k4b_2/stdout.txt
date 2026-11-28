@@ -1,0 +1,2 @@
+[(0, 13, 'KOMPASS', 'var'), (0, 13, 'KOMPASS', 'vig'), (0, 26, '', 'var'), (0, 26, '', 'vig'), (0, 26, 'ABSCISSA', 'var'), (0, 26, 'ABSCISSA', 'vig'), (0, 26, 'BERLIN', 'var'), (0, 26, 'BERLIN', 'vig'), (0, 26, 'CIA', 'var'), (0, 26, 'CIA', 'vig'), (0, 26, 'CLOCK', 'var'), (0, 26, 'CLOCK', 'vig'), (0, 26, 'COMPASS', 'var'), (0, 26, 'COMPASS', 'vig'), (0, 26, 'DESPARATLY', 'var')]
+[(0, 13, 'KOMPASS', 'var'), (0, 13, 'KOMPASS', 'vig')]

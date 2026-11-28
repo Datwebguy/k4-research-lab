@@ -1,0 +1,1 @@
+[('PTAK', 'KRYPTOS', 'vig', 12, 1), ('RUN', 'Crev', 'PALIMPSEST', 'vig', -20)]

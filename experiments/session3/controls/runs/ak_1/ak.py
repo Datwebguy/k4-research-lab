@@ -1,0 +1,33 @@
+C="NGRSZQNTEJCYSLNQEUXDGVYTHSRPBYLBCFLVRINMAQKTYTRTIPDFOEMNWEPWQBHEBUZPTLFTFTXRULJUSJBKTGLHNCHUYBYWK"
+cr={}
+for s,p in ((21,"EASTNORTHEAST"),(63,"BERLINCLOCK")):
+    for i,ch in enumerate(p): cr[s+i]=ch
+def keyed(w):
+    a=""
+    for ch in w+"ABCDEFGHIJKLMNOPQRSTUVWXYZ":
+        if ch not in a:a+=ch
+    return a
+words=["","KRYPTOS","PALIMPSEST","ABSCISSA","BERLIN","CLOCK","SANBORN","SHADOW","EGYPT","LANGLEY"]
+K1="BETWEENSUBTLESHADINGANDTHEABSENCEOFLIGHTLIESTHENUANCEOFIQLUSION"
+K2="ITWASTOTALLYINVISIBLEHOWSTHATPOSSIBLETHEYUSEDTHEEARTHSMAGNETICFIELDXTHEINFORMATIONWASGATHEREDANDTRANSMITTEDUNDERGRUUNDTOANUNKNOWNLOCATIONXDOESLANGLEYKNOWABOUTTHISTHEYSHOULDITSBURIEDOUTTHERESOMEWHEREXWHOKNOWSTHEEXACTLOCATIONONLYWWTHISWASHISLASTMESSAGEXTHIRTYEIGHTDEGREESFIFTYSEVENMINUTESSIXPOINTFIVESECONDSNORTHSEVENTYSEVENDEGREESEIGHTMINUTESFORTYFOURSECONDSWESTXLAYERTWO"
+K3="SLOWLYDESPARATLYSLOWLYTHEREMAINSOFPASSAGEDEBRISTHATENCUMBEREDTHELOWERPARTOFTHEDOORWAYWASREMOVEDWITHTREMBLINGHANDSIMADEATINYBREACHINTHEUPPERLEFTHANDCORNERANDTHENWIDENINGTHEHOLEALITTLEIINSERTEDTHECANDLEANDPEEREDINTHEHOTAIRESCAPINGFROMTHECHAMBERCAUSEDTHEFLAMETOFLICKERBUTPRESENTLYDETAILSOFTHEROOMWITHINEMERGEDFROMTHEMISTXCANYOUSEEANYTHINGQ"
+src=K1+K2+K3; srcs={"K123":src,"K123rev":src[::-1],"Crev":C[::-1]}
+def f(mode,c,q): return {"vig":c-q,"beau":c+q,"var":q-c}[mode]%26
+hits=[]
+for w in words:
+  A=keyed(w); I={ch:i for i,ch in enumerate(A)}
+  for mode in ("vig","beau","var"):
+    ks={i:f(mode,I[C[i]],I[p]) for i,p in cr.items()}
+    # ciphertext autokey
+    for L in range(1,60):
+      if all(i-L>=0 and ks[i]==I[C[i-L]] for i in cr): hits.append(("CTAK",w,mode,L))
+    # plaintext autokey (only checkable where i-L in crib)
+    for L in range(1,13):
+      pairs=[i for i in cr if i-L in cr]
+      if pairs and all(ks[i]==I[cr[i-L]] for i in pairs): hits.append(("PTAK",w,mode,L,len(pairs)))
+    # running key
+    for nm,s in srcs.items():
+      for off in range(-97,len(s)):
+        if all(0<=i+off<len(s) and ks[i]==I[s[i+off]] for i in cr): hits.append(("RUN",nm,w,mode,off))
+      # best partial
+print(hits)

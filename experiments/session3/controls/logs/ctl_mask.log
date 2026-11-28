@@ -1,0 +1,10 @@
+{"search": "mask_a.py", "run": "mask_a_1", "planted": [13, 0, "vig", -6, 6], "PASS": true, "detail": "tested 192660 configs; conflict-free with L<=13: 2; planted in printed list: True"}
+{"search": "mask_a.py", "run": "mask_a_2", "planted": [13, 18, "beau", 6, -6], "PASS": true, "detail": "tested 192660 configs; conflict-free with L<=13: 1; planted in printed list: True"}
+{"search": "mask_a.py", "run": "mask_a_3", "planted": [7, 1, "var", 3, -2], "PASS": true, "detail": "tested 192660 configs; conflict-free with L<=13: 2; planted in printed list: True"}
+{"search": "mask_a.py", "run": "mask_a_4", "planted": [20, 5, "vig", 0, 0], "PASS": true, "detail": "tested 192660 configs; conflict-free with L<=13: 0; planted in printed list: False (L=20 > report cut 13: by design not reported; control checks only no crash)"}
+{"search": "mask_a2.py", "run": "mask_a2_1", "planted": [13, 0, "vig", -6, 6], "PASS": true, "detail": "tested 192660 configs; conflict-free with L<=13: 2; planted in printed list: True"}
+{"search": "mask_a2.py", "run": "mask_a2_2", "planted": [13, 18, "beau", 6, -6], "PASS": true, "detail": "tested 192660 configs; conflict-free with L<=13: 1; planted in printed list: True"}
+{"search": "mask_a2.py", "run": "mask_a2_3", "planted": [7, 1, "var", 3, -2], "PASS": true, "detail": "tested 192660 configs; conflict-free with L<=13: 2; planted in printed list: True"}
+{"search": "mask_a2.py", "run": "mask_a2_4", "planted": [20, 5, "vig", 0, 0], "PASS": true, "detail": "tested 192660 configs; conflict-free with L<=13: 0; planted in printed list: False (L=20 > report cut 13: by design not reported; control checks only no crash)"}
+{"search": "mask_b.py", "run": "mask_b_1", "planted": [11, 13, 7, "vig"], "PASS": true, "detail": "tested 5928 consistent 2; planted printed: True"}
+{"search": "mask_b.py", "run": "mask_b_2", "planted": [5, 19, 12, "beau"], "PASS": true, "detail": "tested 5928 consistent 2; planted printed: True"}

@@ -1,0 +1,3 @@
+tested 192660 configs; conflict-free with L<=13: 2
+(7, 1, 'var', 3, -2)
+(7, 1, 'vig', 3, -2)

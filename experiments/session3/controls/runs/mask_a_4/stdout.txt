@@ -1,0 +1,1 @@
+tested 192660 configs; conflict-free with L<=13: 0

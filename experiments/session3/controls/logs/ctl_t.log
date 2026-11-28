@@ -1,0 +1,9 @@
+{"run": "t_2", "w": 9, "keyword": null, "dir": 1, "model": 1, "alph": "INVISIBLE", "mode": "beau", "L": 11, "PASS": true, "detail": "matched HIT L=11 (planted 11); decrypt agrees=True, known letters=97/97", "total_hits": "28"}
+{"run": "t2_1", "w": 18, "keyword": "TELECOMMUNICATIONS", "dir": 1, "model": 1, "alph": "SHADOW", "mode": "beau", "L": 12, "PASS": true, "detail": "matched HIT L=12 (planted 12); decrypt agrees=True, known letters=64/97", "total_hits": "1"}
+{"run": "t2_2", "w": 10, "keyword": "QUALIFYING", "dir": 0, "model": 0, "alph": "", "mode": "vig", "L": 12, "PASS": true, "detail": "matched HIT L=12 (planted 12); decrypt agrees=True, known letters=97/97", "total_hits": "2"}
+{"run": "t2_3", "w": 26, "keyword": "KRYPTOSABCDEFGHIJLMNQUVWXZ", "dir": 0, "model": 1, "alph": "KRYPTOS", "mode": "var", "L": 7, "PASS": true, "detail": "matched HIT L=7 (planted 7); decrypt agrees=True, known letters=97/97", "total_hits": "2"}
+{"run": "t2_4", "w": 13, "keyword": "PROFESSIONALS", "dir": 1, "model": 0, "alph": "PALIMPSEST", "mode": "vig", "L": 9, "PASS": true, "detail": "matched HIT L=9 (planted 9); decrypt agrees=True, known letters=97/97", "total_hits": "2"}
+{"run": "t_1", "w": 9, "keyword": null, "dir": 0, "model": 0, "alph": "KRYPTOS", "mode": "vig", "L": 12, "PASS": true, "detail": "matched HIT L=12 (planted 12); decrypt agrees=True, known letters=97/97", "total_hits": "4"}
+{"run": "t_4", "w": 6, "keyword": null, "dir": 1, "model": 0, "alph": "TUTANKHAMUN", "mode": "var", "L": 12, "PASS": true, "detail": "matched HIT L=12 (planted 12); decrypt agrees=True, known letters=97/97", "total_hits": "4"}
+{"run": "t_3", "w": 2, "keyword": null, "dir": 0, "model": 1, "alph": "", "mode": "var", "L": 5, "PASS": true, "detail": "matched HIT L=5 (planted 5); decrypt agrees=True, known letters=97/97", "total_hits": "4"}
+ALL PASS

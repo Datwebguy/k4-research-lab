@@ -1,0 +1,2 @@
+[(0, 17, 'INTERPRETATION', 'var'), (0, 17, 'INTERPRETATION', 'vig'), (0, 26, 'LANGLEY', 'var'), (0, 26, 'LANGLEY', 'vig'), (0, 26, 'LUCID', 'var'), (0, 26, 'LUCID', 'vig'), (0, 27, '', 'beau'), (0, 27, '', 'var'), (0, 27, '', 'vig'), (0, 27, 'ABSCISSA', 'beau'), (0, 27, 'ABSCISSA', 'var'), (0, 27, 'ABSCISSA', 'vig'), (0, 27, 'BERLIN', 'beau'), (0, 27, 'BERLIN', 'var'), (0, 27, 'BERLIN', 'vig')]
+[(0, 17, 'INTERPRETATION', 'var'), (0, 17, 'INTERPRETATION', 'vig')]

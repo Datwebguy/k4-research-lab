@@ -1,0 +1,2 @@
+('Q4-KRYPTOS', 'motel') 12
+words 9482 hits 1

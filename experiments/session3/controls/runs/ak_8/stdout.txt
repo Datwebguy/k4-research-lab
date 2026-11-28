@@ -1,0 +1,1 @@
+[('PTAK', 'PALIMPSEST', 'vig', 12, 1), ('PTAK', 'SANBORN', 'var', 12, 1), ('PTAK', 'LANGLEY', 'beau', 12, 1), ('RUN', 'K123', 'LANGLEY', 'beau', -21)]
