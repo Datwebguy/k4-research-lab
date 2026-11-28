@@ -44,3 +44,18 @@ K4 is still unsolved. Every result here is a negative or structural result. Regi
 - World Clock pre-1997 face list: blocked; needs the user's decision on contacting archives or authors.
 - Masking lead L7: no new run. Single-letter masking (any recoding before the encipherment) composes into the families above.
   Position-changing masking breaks the stated crib positions unless Sanborn's positions refer to the ciphertext.
+
+## Later in session 4
+- **Hackathon confirmed** (`reports/HACKATHON_BRIEF.md`). The puzzle is K4, and the page's ciphertext equals ours. The user is registered.
+  The 97-letter rule means masking cannot delete letters. Gate script: `scripts/submission_check.py`.
+- **Route controls:** 6/6 PASS, so registry #6 and #8 are now controlled negatives. **Double-columnar controls** col_4/col_5 are running
+  (`session3/controls/logs/ctl_tr_s4_double.log`).
+- **Exact Quagmire (session3 `quag_exact.py`):**
+  - Q1 SAT at {13,16,19,23,24,26}; Q2 SAT at {16,19,20,23,24,26}. Both agree exactly with `drift_quag.py` a=0.
+  - Q3 vig is UNSAT at every P <= 26; Q3 beau is SAT only at {23,26}.
+  - The process stopped before Q4 and before the control tally, with no error output. Not rerun: Q4 (two free alphabets) is
+    undecidable from the cribs, and Q1-Q3 are cross-checked independently.
+- **Quagmire IV keyword pairs** (`keyword_q4.py`): 4 hits vs 3.47 expected by chance; gibberish. **Rejected.**
+- **Key-skipping fillers** (`null_shift_quag.py`): d = 0-29 fillers between the cribs x Q1/Q2/Q3 x 9002 alphabets (now including
+  AZ and KA, so K1/K2's own method is covered) x drift x L <= 24. 1 hit (SOLVING, 5 equations) vs 4.53 expected by chance;
+  gibberish. **Rejected.**
