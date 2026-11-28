@@ -1,0 +1,8 @@
+# log_transposition (agent: TRANSPOSITION)
+1. Multiset check: cribs need E x3 (EASTNORTHEAST has 2, BERLINCLOCK 1); ciphertext has only 2 E. => PURE transposition of the ciphertext is impossible. Must be transposition + substitution (or misspelled crib region). All other crib letters are available.
+2. Code in tr/: common.h (filter: for a permutation src[p], test (i) crib-consistent monoalphabetic substitution (injective), (ii) periodic key L<=12, modes Vig/Beau/Variant, key indexed by plain pos or cipher pos, 8 alphabets AZ,KRYPTOS,PALIMPSEST,ABSCISSA,BERLIN,CLOCK,EGYPT,SHADOW-keyed).
+3. col.c: single columnar all orders w=2..10 both read directions (8.08M perms tested incl. alphabets) -> 0 hits. Double columnar all orders w1,w2<=6 (both composition orders, directions) -> 11.3M perms, 0 hits (w<=7 run continues).
+4. routes.c: two-stage grid routes: 146 grids (97 ragged W=2..96; padded X N'=98..110 full factorizations), 64 routes each (8 bases: row, snake-row, col, snake-col, spiral x2, diagonal, zigzag diagonal; x4 flips x reversal); write along route in grid A, read row-major, write row-major in grid B, read by route in B; pad letters must land at tail. 37,006,984 perms tested -> 0 mono hits, 0 periodic hits. (inverse run: routes_inv)
+5. routes_inv: same route set plus inverse permutations: 73,973,384 perms total, 0 hits.
+6. Double columnar all orders: (w1,w2) in {2..6}x{w1..6} and (6,7): 40.3M perms cumulative (incl. singles w<=7 earlier in that run), 0 hits. (7,7) = ~200M tests was still running at report time; results append to tr/dbl7.out (grep HIT).
+Conclusion: no transposition(+mono or periodic L<=12 key, 8 alphabets) hit in tested space.

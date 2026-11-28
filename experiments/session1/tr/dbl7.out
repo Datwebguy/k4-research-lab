@@ -1,0 +1,22 @@
+dbl 2 2 done tested=32 mono=0 per=0
+dbl 2 3 done tested=128 mono=0 per=0
+dbl 2 4 done tested=512 mono=0 per=0
+dbl 2 5 done tested=2432 mono=0 per=0
+dbl 2 6 done tested=13952 mono=0 per=0
+dbl 2 7 done tested=94592 mono=0 per=0
+dbl 3 3 done tested=94880 mono=0 per=0
+dbl 3 4 done tested=96032 mono=0 per=0
+dbl 3 5 done tested=101792 mono=0 per=0
+dbl 3 6 done tested=136352 mono=0 per=0
+dbl 3 7 done tested=378272 mono=0 per=0
+dbl 4 4 done tested=382880 mono=0 per=0
+dbl 4 5 done tested=405920 mono=0 per=0
+dbl 4 6 done tested=544160 mono=0 per=0
+dbl 4 7 done tested=1511840 mono=0 per=0
+dbl 5 5 done tested=1627040 mono=0 per=0
+dbl 5 6 done tested=2318240 mono=0 per=0
+dbl 5 7 done tested=7156640 mono=0 per=0
+dbl 6 6 done tested=11303840 mono=0 per=0
+dbl 6 7 done tested=40334240 mono=0 per=0
+dbl 7 7 done tested=243547040 mono=0 per=0
+DONE

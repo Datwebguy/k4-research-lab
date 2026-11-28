@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.db
+*.pkl
+*.bin
+*.o
+experiments/**/gm
+experiments/**/gm2*
+experiments/**/hc*
+experiments/**/vim
+experiments/**/dg_bif

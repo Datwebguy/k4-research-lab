@@ -1,0 +1,1 @@
+TOTAL base 26 L 6 mode 0 alph 0 parityfilter 0: rules 15  states 3.09e+08  trials 4.63e+09  survivors 1679364 (parity-ok 0)
