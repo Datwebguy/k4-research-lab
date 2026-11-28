@@ -13,3 +13,6 @@ experiments/**/dg_bif
 *.egg-info/
 __pycache__/
 experiments/**/bin/
+experiments/**/tr/routes
+experiments/**/tr/routes_inv
+experiments/**/tr/col

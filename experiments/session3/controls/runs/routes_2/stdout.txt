@@ -1,0 +1,6 @@
+grids 146
+PERHIT A12x9/97 ra=39 B7x14 rb=9 alph=1 mode=0 model=0 L=12
+PERHIT A12x9/97 ra=39 B7x14 rb=9 alph=1 mode=2 model=0 L=12
+PERHIT A12x9/97 ra=39 B7x14 rb=10 alph=1 mode=0 model=0 L=12
+PERHIT A12x9/97 ra=39 B7x14 rb=10 alph=1 mode=2 model=0 L=12
+DONE perms_passing_pad=37006984 tested=37006984 mono=0 per=4

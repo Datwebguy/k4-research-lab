@@ -1,8 +1,0 @@
-Traceback (most recent call last):
-  File "/home/user/k4-research-lab/experiments/session3/shift/quag_exact.py", line 107, in <module>
-    r1, sol = cpsat(ct, CRIB, m, q, sign, want_sol=True); r2 = z3solve(ct, CRIB, m, q, sign)
-                                                               ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/user/k4-research-lab/experiments/session3/shift/quag_exact.py", line 61, in z3solve
-    return {z3.sat: "SAT", z3.unsat: "UNSAT"}.get(r, "UNKNOWN")
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-TypeError: unhashable type: 'CheckSatResult'
