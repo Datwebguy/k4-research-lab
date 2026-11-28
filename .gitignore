@@ -11,3 +11,4 @@ experiments/**/hc*
 experiments/**/vim
 experiments/**/dg_bif
 *.egg-info/
+__pycache__/
