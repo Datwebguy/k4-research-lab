@@ -22,8 +22,13 @@ equals `datasets/ciphertext/k4.txt` (we checked it). The page restates the cribs
 - Expect deliberate misspellings and X filler. Do not reject a candidate for odd spelling.
 
 ## What only the user can do
-- Register and confirm an fmsg address with `@hackathon@fmsg.ai`. Only the registered person can win.
+- Register and confirm an fmsg address with `@hackathon@fmsg.ai`. **Done:** the user is registered (2026-11-28). Only the registered person can win.
 - Send the entry. CLAUDE.md forbids us from sending any submission or external message without the user.
+
+## Consequence for models
+The answer must be exactly 97 letters, so a "masking" step cannot delete letters from the plaintext. Fillers or nulls
+can only be letters that stay in the plaintext (for example X padding, or positions the key skips). Models that shrink
+the plaintext below 97 letters are out.
 
 ## Our gate before anything is shown to the user as a candidate
 1. `python scripts/submission_check.py method.py PLAINTEXT` checks that the method has a `decrypt(ciphertext)` function.
