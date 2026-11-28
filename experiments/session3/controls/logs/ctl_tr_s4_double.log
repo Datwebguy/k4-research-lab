@@ -1,0 +1,3 @@
+{"search": "tr/col.c", "run": "col_4", "args": "1 7", "sub": ["mono"], "want": "dbl w1=7 w2=7 ia=1470 ib=1032 d=10", "PASS": true, "detail": "MONOHIT dbl w1=7 w2=7 ia=1470 ib=1032 d=10 hasthattbeina?ail... decrypt agrees=True, known=84/97", "last": ["DONE"], "nmono": 10080, "nper": 0}
+{"search": "tr/col.c", "run": "col_5", "args": "1 7", "sub": ["per", 1, 2, 1, 9], "want": "dblB w1=6 w2=7 ia=508 ib=2024 d=01", "PASS": true, "detail": "PERHIT dblB w1=6 w2=7 ia=508 ib=2024 d=01 alph=1 mode=2 model=1 L=9", "last": ["DONE"], "nmono": 0, "nper": 2}
+ALL PASS
