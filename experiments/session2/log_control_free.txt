@@ -1,0 +1,7 @@
+mod 3 (offset, found_score, true_score, nonCribAcc): [(0, -3.98, -4.09, 0.808), (120, -4.154, -4.266, 0.63), (250, -4.077, -4.199, 0.918)] 3s
+mod 4 (offset, found_score, true_score, nonCribAcc): [(0, -3.935, -4.09, 0.849), (120, -4.164, -4.266, 0.63), (250, -3.9, -4.199, 0.575)] 5s
+mod 5 (offset, found_score, true_score, nonCribAcc): [(0, -3.802, -4.09, 0.63), (120, -3.962, -4.266, 0.411), (250, -3.848, -4.199, 0.452)] 7s
+mod 6 (offset, found_score, true_score, nonCribAcc): [(0, -3.694, -4.09, 0.479), (120, -3.901, -4.266, 0.493), (250, -3.793, -4.199, 0.562)] 9s
+mod 8 (offset, found_score, true_score, nonCribAcc): [(0, -3.715, -4.09, 0.219), (120, -3.655, -4.266, 0.425), (250, -3.641, -4.199, 0.411)] 11s
+mod 11 (offset, found_score, true_score, nonCribAcc): [(0, -3.56, -4.09, 0.315), (120, -3.599, -4.266, 0.219), (250, -3.565, -4.199, 0.288)] 13s
+mod 13 (offset, found_score, true_score, nonCribAcc): [(0, -3.512, -4.09, 0.301), (120, -3.575, -4.266, 0.247), (250, -3.505, -4.199, 0.219)] 15s

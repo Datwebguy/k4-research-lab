@@ -1,0 +1,12 @@
+vigS m 3 planted -> SAT
+vigS m 5 planted -> SAT
+vigS m 8 planted -> SAT
+beauS m 3 planted -> SAT
+beauS m 5 planted -> SAT
+beauS m 8 planted -> SAT
+vig2 m 3 planted -> SAT
+vig2 m 5 planted -> SAT
+vig2 m 8 planted -> SAT
+beau2 m 3 planted -> SAT
+beau2 m 5 planted -> SAT
+beau2 m 8 planted -> SAT

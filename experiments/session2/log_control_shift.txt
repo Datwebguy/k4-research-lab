@@ -1,0 +1,8 @@
+vig2 m 8 off 0 found -5.842 true -4.09 acc 0.2054794520547945
+vig2 m 8 off 120 found -5.704 true -4.266 acc 0.3013698630136986
+vig2 m 13 off 0 found -5.233 true -4.09 acc 0.273972602739726
+vig2 m 13 off 120 found -5.209 true -4.266 acc 0.136986301369863
+vigS m 8 off 0 found -6.809 true -4.09 acc 0.589041095890411
+vigS m 8 off 120 found -5.913 true -4.266 acc 0.726027397260274
+beauS m 13 off 0 found -6.735 true -4.09 acc 0.3013698630136986
+beauS m 13 off 120 found -7.044 true -4.266 acc 0.2465753424657534

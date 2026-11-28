@@ -1,0 +1,15 @@
+class functions (deduped partitions, >=3 classes): 3128
+consistent with free alphabets & 24 cribs: 495
+  mod      total    46 consistent    30
+  blk      total   282 consistent     0
+  diag     total   376 consistent    78
+  fib      total    14 consistent     2
+  prime    total    14 consistent     2
+  tri      total    14 consistent     3
+  sq       total    14 consistent     2
+  pow      total    14 consistent     2
+  xor      total  1090 consistent   212
+  pop      total  1082 consistent   127
+  and      total   182 consistent    37
+consistent by #classes: [(6, 23), (7, 3), (8, 34), (9, 4), (10, 31), (11, 23), (12, 63), (13, 59), (14, 74), (15, 30), (16, 36), (17, 2), (18, 4), (19, 7), (20, 2), (21, 1), (22, 3), (23, 4), (24, 2), (25, 4), (26, 7), (27, 3), (28, 2), (29, 3), (30, 3), (31, 3), (32, 14), (33, 5), (34, 4), (35, 2), (36, 2), (37, 3), (38, 3), (39, 3), (40, 3), (41, 3), (42, 2), (43, 1), (44, 1), (45, 1), (46, 2), (47, 2), (48, 3), (49, 4), (50, 3), (64, 3), (97, 1)]
+mod m consistency: {3: False, 4: False, 5: False, 6: False, 7: False, 8: True, 9: False, 10: False, 11: True, 12: True, 13: True, 14: False, 15: False, 16: True}

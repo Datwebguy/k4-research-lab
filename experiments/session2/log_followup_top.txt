@@ -1,0 +1,8 @@
+pop104_x_mod8|o0 k 16 real -3.422 null mean/sd/max -3.428 0.039 -3.348 z 0.16 nulls>=real: 16
+and101|o1 k 14 real -3.469 null mean/sd/max -3.503 0.056 -3.406 z 0.61 nulls>=real: 11
+xor45_mod11|o0 k 11 real -3.559 null mean/sd/max -3.541 0.052 -3.461 z -0.35 nulls>=real: 28
+xor40_mod12|o1 k 12 real -3.436 null mean/sd/max -3.506 0.057 -3.426 z 1.22 nulls>=real: 3
+xor14_mod15|o1 k 15 real -3.395 null mean/sd/max -3.447 0.038 -3.382 z 1.37 nulls>=real: 1
+xor31_mod15|o1 k 15 real -3.427 null mean/sd/max -3.431 0.043 -3.355 z 0.09 nulls>=real: 20
+xor43_mod13|o0 k 13 real -3.437 null mean/sd/max -3.477 0.049 -3.354 z 0.82 nulls>=real: 7
+xor40_mod12|o0 k 12 real -3.437 null mean/sd/max -3.501 0.046 -3.421 z 1.39 nulls>=real: 2

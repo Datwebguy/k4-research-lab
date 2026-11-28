@@ -26,6 +26,8 @@ E = [  # agent, family, hypothesis, params, result, status, space, script
 ("gromark","vimark keyword","9168 keywords, all lag pairs, vig/beau/var, 3 alphabet types",{},"2.0e8 trials, best 9/24, none full (checker validated on synthetic)","rejected","2.0e8","experiments/session1/vim.c"),
 ("lead","structure","min substitution alphabets forced by 24 cribs",{},"3 (CP-SAT: 1 and 2 proved infeasible); E at 22,31,65 -> F,G,Y","completed",None,"scripts/crib_conflict.py"),
 ("gromark","structure","parity invariant: (cipher idx + position) mod 2 constant per repeated crib letter (AZ index)",{},"holds 13/13 with AZ index; eliminates short-lag AZ Gromark families","completed",None,"experiments/session1/gm_parity.py"),
+("gromark","generalized gromark free alphabets","lagged-Fibonacci keys, bases 3-12/26, primer L2-8, both alphabets free; crib-constrained annealing, crib-free score",{"trials":"2.3e10"},"Control reproduces Bean's 39 base-10 primers. Best real-survivor score -4.80 (not annealed: L8 bases 9-12, base26 L6; some sets sampled 1/10-1/20); all gibberish/overfit; 0 candidates","rejected","2.3e10 + 2e8 vimark","experiments/session1/gm2.c,hc2.c"),
+("gromark","gromark parity","GF(2) parity analysis of two-term lag families",{},"All max-lag<=7 families eliminated for AZ cipher alphabet; vacuous for free alphabets","completed",None,"experiments/session1/gm_parity.py"),
 ]
 n=0
 for a,f,h,p,res,st,sp,sc in E:
